@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block page_title %}ML Experiments{% endblock %}
+{% block content %}
+<div class="ml-container">
+    <div class="ml-controls">
+        <div class="model-selector">
+            <h3>Model Selection</h3>
+            <div class="model-buttons" id="modelButtons">
+                <button class="model-btn active" data-model="Logistic Regression">Logistic Regression</button>
+                <button class="model-btn" data-model="Decision Tree">Decision Tree</button>
+                <button class="model-btn" data-model="Random Forest">Random Forest</button>
+                <button class="model-btn" data-model="KNN">K-Nearest Neighbors</button>
+            </div>
+        </div>
+        <div class="ml-actions">
+            <button id="runModelBtn" class="btn btn-primary btn-lg">Run Experiment</button>
+            <button id="compareAllBtn" class="btn btn-secondary btn-lg">Compare All Models</button>
+        </div>
+        <div class="ml-dataset-status" id="mlDatasetStatus">
+            <span class="status-badge">No dataset loaded</span>
+        </div>
+    </div>
+
+    <div class="ml-results" id="mlResults">
+        <div class="empty-state">Run an experiment to see results. Load a dataset from the Dataset Explorer first.</div>
+    </div>
+</div>
+{% endblock %}
+{% block extra_scripts %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="{{ url_for('static', filename='js/ml.js') }}"></script>
+{% endblock %}

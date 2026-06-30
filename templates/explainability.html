@@ -1,0 +1,114 @@
+{% extends "base.html" %}
+{% block page_title %}Explainability & Trust{% endblock %}
+{% block content %}
+<div class="ethics-container">
+    <div class="ethics-hero">
+        <h2>Trustworthy AI in Healthcare</h2>
+        <p>A comprehensive analysis of explainability, ethics, privacy, fairness, and governance considerations for AI systems in health informatics.</p>
+    </div>
+
+    <div class="ethics-grid">
+        <div class="ethics-card">
+            <div class="ethics-icon">&#9432;</div>
+            <h3>Explainability (XAI)</h3>
+            <p>Healthcare AI models must provide interpretable explanations for their predictions to enable clinician verification, build trust, and meet regulatory requirements. Key methods include SHAP, LIME, and counterfactual explanations.</p>
+            <ul>
+                <li>Feature attribution methods identify which variables most influenced a prediction</li>
+                <li>Counterfactual explanations show what would need to change for a different outcome</li>
+                <li>Model-agnostic approaches work across any ML algorithm</li>
+                <li>Clinician-centered evaluation frameworks assess explanation quality</li>
+            </ul>
+        </div>
+
+        <div class="ethics-card">
+            <div class="ethics-icon">&#9632;</div>
+            <h3>Privacy & Data Protection</h3>
+            <p>Patient data confidentiality is paramount in healthcare AI. Regulations like HIPAA and GDPR mandate strict data protection measures throughout the ML lifecycle.</p>
+            <ul>
+                <li>Federated learning enables training across institutions without sharing raw data</li>
+                <li>Differential privacy provides mathematical guarantees against re-identification</li>
+                <li>Synthetic data generation creates privacy-preserving alternatives to real data</li>
+                <li>Secure multi-party computation allows collaborative analysis on encrypted data</li>
+            </ul>
+        </div>
+
+        <div class="ethics-card">
+            <div class="ethics-icon">&#9673;</div>
+            <h3>Fairness & Bias Mitigation</h3>
+            <p>AI systems in healthcare must perform equitably across demographic groups to avoid exacerbating existing health disparities.</p>
+            <ul>
+                <li>Algorithmic bias can arise from unbalanced training data or biased labels</li>
+                <li>Fairness metrics include demographic parity, equal opportunity, and equalized odds</li>
+                <li>Intersectional analysis evaluates bias across multiple demographic dimensions</li>
+                <li>Mitigation strategies span pre-processing, in-processing, and post-processing approaches</li>
+            </ul>
+        </div>
+
+        <div class="ethics-card">
+            <div class="ethics-icon">&#9733;</div>
+            <h3>Accountability & Governance</h3>
+            <p>Clear accountability frameworks are essential for responsible deployment of AI in clinical settings, defining who is responsible when AI-assisted decisions lead to adverse outcomes.</p>
+            <ul>
+                <li>Model documentation standards (model cards, datasheets) improve transparency</li>
+                <li>Audit trails track model predictions and data lineage</li>
+                <li>Human-in-the-loop systems maintain clinician oversight</li>
+                <li>Regulatory frameworks (FDA, CE marking) define approval pathways</li>
+            </ul>
+        </div>
+
+        <div class="ethics-card">
+            <div class="ethics-icon">&#9671;</div>
+            <h3>Cybersecurity in Healthcare AI</h3>
+            <p>Healthcare AI systems are vulnerable to adversarial attacks, data poisoning, and model extraction that could compromise patient safety.</p>
+            <ul>
+                <li>Adversarial examples can cause misdiagnosis in medical imaging models</li>
+                <li>Data poisoning attacks manipulate training data to alter model behavior</li>
+                <li>Model inversion attacks can reconstruct patient data from model parameters</li>
+                <li>Robust ML techniques and continuous security monitoring are essential</li>
+            </ul>
+        </div>
+
+        <div class="ethics-card">
+            <div class="ethics-icon">&#9638;</div>
+            <h3>Standardization & Regulation</h3>
+            <p>Harmonized standards and regulatory frameworks are needed to ensure safe, effective, and equitable AI deployment across healthcare systems.</p>
+            <ul>
+                <li>FDA AI/ML-based SaMD framework defines risk-based approval categories</li>
+                <li>ISO 13485 and IEC 62304 provide quality management and software lifecycle standards</li>
+                <li>WHO guidance on AI for health addresses ethics and governance</li>
+                <li>International standards for XAI evaluation and model validation are under development</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="ethics-summary">
+        <h3>Framework for Trustworthy Healthcare AI</h3>
+        <div class="framework-diagram">
+            <div class="framework-item">
+                <span class="fw-step">1</span>
+                <span class="fw-text">Data Governance & Privacy Protection</span>
+            </div>
+            <div class="framework-arrow">&#8595;</div>
+            <div class="framework-item">
+                <span class="fw-step">2</span>
+                <span class="fw-text">Fairness-Aware Model Development</span>
+            </div>
+            <div class="framework-arrow">&#8595;</div>
+            <div class="framework-item">
+                <span class="fw-step">3</span>
+                <span class="fw-text">Explainability & Transparency</span>
+            </div>
+            <div class="framework-arrow">&#8595;</div>
+            <div class="framework-item">
+                <span class="fw-step">4</span>
+                <span class="fw-text">Validation & Regulatory Compliance</span>
+            </div>
+            <div class="framework-arrow">&#8595;</div>
+            <div class="framework-item">
+                <span class="fw-step">5</span>
+                <span class="fw-text">Deployment, Monitoring & Accountability</span>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

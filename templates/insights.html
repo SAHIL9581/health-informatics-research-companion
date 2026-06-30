@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+{% block page_title %}Research Insights{% endblock %}
+{% block content %}
+<div class="insights-container">
+    <div class="insights-tabs">
+        <button class="tab-btn active" data-tab="trends">Trend Analysis</button>
+        <button class="tab-btn" data-tab="domains">Domain Analysis</button>
+        <button class="tab-btn" data-tab="methods">AI Methods</button>
+        <button class="tab-btn" data-tab="challenges">Challenges</button>
+        <button class="tab-btn" data-tab="future">Future Directions</button>
+    </div>
+
+    <div class="insights-content">
+        <div class="tab-panel active" id="tab-trends">
+            <div class="insight-section">
+                <h2>Research Publication Trends</h2>
+                <p>Analysis of publication patterns across years, domains, and methodologies.</p>
+                <div class="chart-container">
+                    <canvas id="trendChart"></canvas>
+                </div>
+                <div class="stats-grid" id="trendStats"></div>
+            </div>
+        </div>
+
+        <div class="tab-panel" id="tab-domains">
+            <div class="insight-section">
+                <h2>Research Domain Distribution</h2>
+                <p>Breakdown of research across health informatics sub-domains.</p>
+                <div class="chart-container">
+                    <canvas id="domainInsightChart"></canvas>
+                </div>
+                <div class="stats-grid" id="domainStats"></div>
+            </div>
+        </div>
+
+        <div class="tab-panel" id="tab-methods">
+            <div class="insight-section">
+                <h2>AI Methods Analysis</h2>
+                <p>Distribution of AI and machine learning methodologies across papers.</p>
+                <div class="chart-container">
+                    <canvas id="methodInsightChart"></canvas>
+                </div>
+                <div class="stats-grid" id="methodStats"></div>
+            </div>
+        </div>
+
+        <div class="tab-panel" id="tab-challenges">
+            <div class="insight-section">
+                <h2>Key Challenges</h2>
+                <p>Analysis of recurring challenges identified in health informatics research.</p>
+                <div class="challenges-grid" id="challengesList"></div>
+            </div>
+        </div>
+
+        <div class="tab-panel" id="tab-future">
+            <div class="insight-section">
+                <h2>Future Research Directions</h2>
+                <p>Emerging trends and future scope identified across the research corpus.</p>
+                <div class="challenges-grid" id="futureList"></div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+{% block extra_scripts %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="{{ url_for('static', filename='js/insights.js') }}"></script>
+{% endblock %}

@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+{% block page_title %}Dataset Explorer{% endblock %}
+{% block content %}
+<div class="datasets-container">
+    <div class="dataset-actions">
+        <div class="upload-section">
+            <h3>Upload Dataset</h3>
+            <form id="uploadForm" class="upload-form">
+                <div class="file-input-wrapper">
+                    <input type="file" id="fileInput" accept=".csv" class="file-input">
+                    <label for="fileInput" class="file-label">Choose CSV File</label>
+                </div>
+                <button type="submit" class="btn btn-primary">Upload & Analyze</button>
+            </form>
+            <div class="divider-text">or</div>
+            <button id="loadSampleBtn" class="btn btn-secondary">Load Sample Healthcare Dataset</button>
+        </div>
+        <div class="dataset-status" id="datasetStatus">
+            <div class="status-placeholder">No dataset loaded. Upload a CSV or load the sample dataset.</div>
+        </div>
+    </div>
+
+    <div class="dataset-tabs">
+        <button class="tab-btn active" data-tab="profile">Profile</button>
+        <button class="tab-btn" data-tab="preview">Preview</button>
+        <button class="tab-btn" data-tab="stats">Statistics</button>
+        <button class="tab-btn" data-tab="correlation">Correlation</button>
+        <button class="tab-btn" data-tab="preprocess">Preprocessing</button>
+    </div>
+
+    <div class="tab-panel active" id="tab-profile">
+        <div class="profile-grid" id="profileContent">
+            <div class="empty-state">Load a dataset to view profiling information.</div>
+        </div>
+    </div>
+
+    <div class="tab-panel" id="tab-preview">
+        <div class="table-wrapper" id="previewContent">
+            <div class="empty-state">Load a dataset to preview rows.</div>
+        </div>
+    </div>
+
+    <div class="tab-panel" id="tab-stats">
+        <div class="stats-content" id="statsContent">
+            <div class="empty-state">Load a dataset to view descriptive statistics.</div>
+        </div>
+    </div>
+
+    <div class="tab-panel" id="tab-correlation">
+        <div class="correlation-content" id="correlationContent">
+            <div class="empty-state">Load a dataset to view correlation analysis.</div>
+        </div>
+    </div>
+
+    <div class="tab-panel" id="tab-preprocess">
+        <div class="preprocess-content" id="preprocessContent">
+            <div class="empty-state">Load a dataset to preprocess data.</div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+{% block extra_scripts %}
+<script src="{{ url_for('static', filename='js/datasets.js') }}"></script>
+{% endblock %}

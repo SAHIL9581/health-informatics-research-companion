@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block page_title %}Research Papers{% endblock %}
+{% block content %}
+<div class="papers-container">
+    <div class="papers-controls">
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search papers by title or abstract..." class="form-input">
+            <button id="searchBtn" class="btn btn-primary">Search</button>
+        </div>
+        <div class="filter-controls">
+            <select id="domainFilter" class="form-select">
+                <option value="">All Domains</option>
+            </select>
+            <select id="methodFilter" class="form-select">
+                <option value="">All AI Methods</option>
+            </select>
+            <select id="yearFilter" class="form-select">
+                <option value="">All Years</option>
+            </select>
+            <select id="sortBy" class="form-select">
+                <option value="year">Sort by Year</option>
+                <option value="title">Sort by Title</option>
+            </select>
+            <button id="resetFilters" class="btn btn-secondary">Reset</button>
+        </div>
+        <div class="results-info">
+            <span id="resultsCount">Loading...</span>
+        </div>
+    </div>
+
+    <div class="papers-list" id="papersList">
+        <div class="loading">Loading papers...</div>
+    </div>
+
+    <div class="pagination" id="pagination"></div>
+</div>
+{% endblock %}
+{% block extra_scripts %}
+<script src="{{ url_for('static', filename='js/papers.js') }}"></script>
+{% endblock %}

@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block page_title %}Paper Detail{% endblock %}
+{% block content %}
+<div class="paper-detail-container" id="paperDetail">
+    <div class="loading">Loading paper details...</div>
+</div>
+{% endblock %}
+{% block extra_scripts %}
+<script>
+    const PAPER_ID = {{ paper_id }};
+</script>
+<script src="{{ url_for('static', filename='js/papers.js') }}"></script>
+{% endblock %}

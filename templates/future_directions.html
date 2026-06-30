@@ -1,0 +1,117 @@
+{% extends "base.html" %}
+{% block page_title %}Future Directions{% endblock %}
+{% block content %}
+<div class="future-container">
+    <div class="future-hero">
+        <h2>Future Directions in AI for Health Informatics</h2>
+        <p>Exploring emerging technologies and research trajectories that will shape the next generation of healthcare AI systems.</p>
+    </div>
+
+    <div class="future-grid">
+        <div class="future-card featured">
+            <div class="future-icon">&#9733;</div>
+            <h3>Generative AI in Healthcare</h3>
+            <p>Generative AI technologies including large language models (LLMs), diffusion models, and GANs are transforming healthcare through clinical documentation automation, synthetic data generation, drug discovery acceleration, and personalized treatment planning.</p>
+            <div class="future-details">
+                <h4>Key Applications</h4>
+                <ul>
+                    <li>Automated clinical note generation and summarization from patient encounters</li>
+                    <li>Synthetic electronic health record generation for privacy-preserving research</li>
+                    <li>AI-powered clinical trial matching and protocol optimization</li>
+                    <li>Drug discovery through molecular generation and protein folding prediction</li>
+                    <li>Medical imaging enhancement and reconstruction</li>
+                </ul>
+                <h4>Challenges</h4>
+                <ul>
+                    <li>Hallucination and factual inconsistency in clinical content generation</li>
+                    <li>Validation frameworks for generative model outputs</li>
+                    <li>Regulatory pathways for AI-generated clinical content</li>
+                    <li>Computational cost and environmental impact of large-scale generative models</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="future-card">
+            <div class="future-icon">&#9671;</div>
+            <h3>Synthetic Data & Digital Twins</h3>
+            <p>Synthetic data generation and digital twin technologies will enable privacy-preserving research, rare disease modeling, and personalized medicine through high-fidelity patient simulations.</p>
+        </div>
+
+        <div class="future-card">
+            <div class="future-icon">&#9776;</div>
+            <h3>LLMs for Electronic Health Records</h3>
+            <p>Large language models fine-tuned on clinical text will revolutionize EHR interaction through natural language queries, automated coding, and intelligent clinical decision support.</p>
+        </div>
+
+        <div class="future-card">
+            <div class="future-icon">&#9673;</div>
+            <h3>Clinical Chatbots & Conversational AI</h3>
+            <p>Advanced conversational agents will provide patient-facing health screening, medication management support, mental health triage, and chronic disease management assistance.</p>
+        </div>
+
+        <div class="future-card">
+            <div class="future-icon">&#8594;</div>
+            <h3>Transfer & Continual Learning</h3>
+            <p>Transfer learning from foundation models and continual learning systems will enable AI models that adapt to new diseases, populations, and clinical practices without catastrophic forgetting.</p>
+        </div>
+
+        <div class="future-card">
+            <div class="future-icon">&#9632;</div>
+            <h3>Federated & Privacy-Preserving Learning</h3>
+            <p>Federated learning frameworks will enable collaborative model training across healthcare institutions while preserving patient data privacy and complying with regulatory requirements.</p>
+        </div>
+
+        <div class="future-card">
+            <div class="future-icon">&#9638;</div>
+            <h3>Multimodal AI for Healthcare</h3>
+            <p>Integration of imaging, genomic, clinical text, wearable sensor, and social determinant data will enable holistic patient modeling and precision medicine at unprecedented scale.</p>
+        </div>
+
+        <div class="future-card">
+            <div class="future-icon">&#9432;</div>
+            <h3>Social Healthcare Analytics</h3>
+            <p>AI-powered analysis of social determinants of health, population health trends, and health equity metrics will inform public health policy and targeted interventions.</p>
+        </div>
+
+        <div class="future-card">
+            <div class="future-icon">&#9733;</div>
+            <h3>AI in Developing Nations</h3>
+            <p>Mobile-first AI solutions, low-resource deployment strategies, and locally appropriate health AI applications will address healthcare access disparities in low- and middle-income countries.</p>
+        </div>
+    </div>
+
+    <div class="timeline-section">
+        <h3>Technology Maturity Timeline</h3>
+        <div class="timeline">
+            <div class="timeline-item current">
+                <div class="timeline-year">2024</div>
+                <div class="timeline-content">
+                    <h4>Current State</h4>
+                    <p>LLMs for clinical NLP, AI-assisted imaging, federated learning pilots, regulatory frameworks emerging</p>
+                </div>
+            </div>
+            <div class="timeline-item near">
+                <div class="timeline-year">2025-2026</div>
+                <div class="timeline-content">
+                    <h4>Near Term</h4>
+                    <p>Multimodal foundation models, synthetic data acceptance, AI-augmented clinical workflows, expanded FDA approvals</p>
+                </div>
+            </div>
+            <div class="timeline-item mid">
+                <div class="timeline-year">2027-2028</div>
+                <div class="timeline-content">
+                    <h4>Mid Term</h4>
+                    <p>Autonomous AI for routine diagnoses, digital twin integration, continuous learning in production, global health AI deployment</p>
+                </div>
+            </div>
+            <div class="timeline-item far">
+                <div class="timeline-year">2029+</div>
+                <div class="timeline-content">
+                    <h4>Long Term</h4>
+                    <p>AGI-level clinical reasoning, personalized AI health assistants, closed-loop treatment systems, worldwide health AI equity</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

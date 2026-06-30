@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block page_title %}Welcome{% endblock %}
+{% block content %}
+<div class="landing-container">
+    <div class="landing-hero">
+        <div class="hero-badge">Research Platform v1.0</div>
+        <h1 class="hero-title">Health Informatics<br>Research Companion</h1>
+        <p class="hero-subtitle">A comprehensive academic platform for exploring recent advances in Artificial Intelligence and Generative AI for Health Informatics. Analyze research, run ML experiments, and explore the future of AI in healthcare.</p>
+        <div class="hero-actions">
+            <a href="{{ url_for('main.dashboard') }}" class="btn btn-primary btn-lg">Enter Dashboard</a>
+            <a href="{{ url_for('main.capstone') }}" class="btn btn-secondary btn-lg">View Capstone Analysis</a>
+        </div>
+    </div>
+    <div class="landing-modules">
+        <div class="module-card" onclick="window.location.href='{{ url_for('main.papers') }}'">
+            <div class="module-icon">&#9776;</div>
+            <h3>Research Papers</h3>
+            <p>Explore 22+ curated papers on AI in health informatics with search, filtering, and metadata analysis.</p>
+        </div>
+        <div class="module-card" onclick="window.location.href='{{ url_for('main.insights') }}'">
+            <div class="module-icon">&#9673;</div>
+            <h3>Research Insights</h3>
+            <p>Interactive trend analysis, domain distribution, and research gap identification.</p>
+        </div>
+        <div class="module-card" onclick="window.location.href='{{ url_for('main.ml_experiments') }}'">
+            <div class="module-icon">&#9671;</div>
+            <h3>ML Experiments</h3>
+            <p>Run real machine learning models on healthcare data with comprehensive evaluation metrics.</p>
+        </div>
+        <div class="module-card" onclick="window.location.href='{{ url_for('main.datasets') }}'">
+            <div class="module-icon">&#9638;</div>
+            <h3>Dataset Explorer</h3>
+            <p>Upload, profile, and preprocess healthcare datasets with automated statistical analysis.</p>
+        </div>
+        <div class="module-card" onclick="window.location.href='{{ url_for('main.explainability') }}'">
+            <div class="module-icon">&#9432;</div>
+            <h3>Explainability & Trust</h3>
+            <p>Study privacy, ethics, fairness, and governance in healthcare AI systems.</p>
+        </div>
+        <div class="module-card" onclick="window.location.href='{{ url_for('main.future_directions') }}'">
+            <div class="module-icon">&#8594;</div>
+            <h3>Future Directions</h3>
+            <p>Explore GenAI, federated learning, multimodal AI, and next-generation health technologies.</p>
+        </div>
+    </div>
+</div>
+{% endblock %}

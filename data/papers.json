@@ -1,0 +1,222 @@
+[
+    {
+        "id": 1,
+        "title": "Deep Learning for Early Detection of Diabetic Retinopathy Using Fundus Images",
+        "year": 2023,
+        "domain": "Medical Imaging",
+        "ai_method": "Deep Learning (CNN)",
+        "abstract": "This study presents a convolutional neural network architecture for automated detection of diabetic retinopathy from retinal fundus images. The model achieves 97.2% sensitivity and 96.8% specificity on a benchmark dataset of over 35,000 images, demonstrating clinical-grade performance for screening programs in resource-limited settings.",
+        "challenges": "Class imbalance between disease stages, variability in image quality across acquisition devices, lack of labeled data for rare pathologies, regulatory hurdles for clinical deployment, and interpretability of deep learning decisions for clinicians.",
+        "future_scope": "Integration with explainable AI techniques for lesion localization, federated learning across institutions to preserve patient privacy, deployment on edge devices for point-of-care screening, and longitudinal tracking of disease progression."
+    },
+    {
+        "id": 2,
+        "title": "Transformer-Based Clinical Note Summarization for Electronic Health Records",
+        "year": 2024,
+        "domain": "NLP for Healthcare",
+        "ai_method": "Transformer Models (BERT, GPT)",
+        "abstract": "We propose a fine-tuned clinical BERT model augmented with a hierarchical attention mechanism for abstractive summarization of unstructured clinical notes. Evaluated on the MIMIC-III dataset, our approach achieves ROUGE-L scores of 0.412, outperforming previous state-of-the-art methods while preserving critical clinical entities.",
+        "challenges": "Handling of medical acronyms and abbreviations, de-identification of protected health information, domain shift between hospital systems, maintaining factual consistency in generated summaries, and evaluation metric limitations for clinical text.",
+        "future_scope": "Integration with structured EHR data for multimodal summarization, real-time clinical decision support, multilingual clinical NLP for global health applications, and patient-facing summarization tools."
+    },
+    {
+        "id": 3,
+        "title": "Federated Learning for Privacy-Preserving Predictive Modeling in Intensive Care Units",
+        "year": 2024,
+        "domain": "Privacy-Preserving ML",
+        "ai_method": "Federated Learning",
+        "abstract": "This research implements a federated learning framework across five hospital ICU datasets to predict patient mortality and length of stay. The federated model achieves performance within 2.3% of the centralized model while ensuring that patient data never leaves individual hospital networks. Differential privacy guarantees are provided with epsilon = 8.",
+        "challenges": "Communication overhead between participating hospitals, statistical heterogeneity across institution populations, variable data quality and missingness patterns, legal and governance frameworks for multi-institutional learning, and incentive mechanisms for hospital participation.",
+        "future_scope": "Personalized federated learning for rare conditions, integration with secure multi-party computation, regulatory sandbox development, and expansion to cross-border healthcare networks."
+    },
+    {
+        "id": 4,
+        "title": "Generative Adversarial Networks for Synthetic Medical Image Generation",
+        "year": 2023,
+        "domain": "Generative AI",
+        "ai_method": "GANs",
+        "abstract": "We develop a StyleGAN3-based architecture for generating high-fidelity synthetic chest X-ray images that preserve pathological characteristics. Clinical evaluation by three radiologists shows that synthetic images are indistinguishable from real images in 89% of cases, and models trained on augmented datasets show 4.7% improvement in classification accuracy.",
+        "challenges": "Mode collapse in rare disease generation, ensuring pathological fidelity in synthetic images, ethical considerations around synthetic data misuse, validation frameworks for synthetic data quality, and regulatory acceptance of synthetic-augmented training pipelines.",
+        "future_scope": "Controlled generation of specific disease phenotypes, privacy-preserving data sharing through synthetic repositories, integration with diffusion models for higher quality generation, and standardized synthetic data quality metrics."
+    },
+    {
+        "id": 5,
+        "title": "XAI-Driven Clinical Decision Support for Cancer Treatment Recommendation",
+        "year": 2024,
+        "domain": "Explainable AI",
+        "ai_method": "Explainable AI (SHAP, LIME)",
+        "abstract": "This paper presents an interpretable clinical decision support system that combines gradient-boosted trees with SHAP explanations for personalized cancer treatment recommendations. The system provides both predictions and feature-level explanations, achieving 94.1% treatment recommendation accuracy while enabling clinician verification of model reasoning.",
+        "challenges": "Balancing model complexity with interpretability, clinician trust and adoption barriers, explanation faithfulness versus comprehensibility, handling of counterfactual explanations in high-dimensional spaces, and regulatory validation of explanation methods.",
+        "future_scope": "Integration with multimodal patient data including genomics, real-time explanation generation for time-critical decisions, personalized explanation tailoring to clinician expertise levels, and prospective clinical trials of XAI systems."
+    },
+    {
+        "id": 6,
+        "title": "Reinforcement Learning for Dynamic Treatment Regimens in Sepsis Management",
+        "year": 2023,
+        "domain": "Reinforcement Learning",
+        "ai_method": "Deep Reinforcement Learning",
+        "abstract": "We propose a deep Q-network framework for optimizing vasopressor and fluid resuscitation dosing in septic patients. Using the MIMIC-III database, the RL agent suggest treatment policies that achieve 3.8% lower mortality compared to clinician policies in counterfactual evaluation, while maintaining safety constraints.",
+        "challenges": "Off-policy evaluation in healthcare settings, safe exploration during training, clinical action space constraints, partial observability of patient state, and validation methodology for treatment policy recommendations.",
+        "future_scope": "Integration with online learning for policy refinement, multi-objective RL balancing efficacy and cost, human-in-the-loop frameworks for safe deployment, and prospective clinical validation studies."
+    },
+    {
+        "id": 7,
+        "title": "Multimodal Fusion of Clinical and Genomic Data for Precision Oncology",
+        "year": 2024,
+        "domain": "Precision Medicine",
+        "ai_method": "Multimodal Deep Learning",
+        "abstract": "This research presents a multimodal attention-based neural network that integrates structured clinical data, unstructured clinical notes, and genomic sequencing data for cancer prognosis prediction. The fused model achieves a C-index of 0.812 on The Cancer Genome Atlas (TCGA) data, significantly outperforming unimodal approaches.",
+        "challenges": "Heterogeneous data types with different dimensionalities, missing modalities in clinical practice, temporal alignment of clinical and genomic measurements, interpretability of cross-modal interactions, and data sharing restrictions for genomic data.",
+        "future_scope": "Integration with proteomic and metabolomic data, dynamic updating with new clinical evidence, deployment in community oncology settings, and privacy-preserving genomic ML techniques."
+    },
+    {
+        "id": 8,
+        "title": "Large Language Models for Automated Medical Coding and Billing",
+        "year": 2024,
+        "domain": "NLP for Healthcare",
+        "ai_method": "Large Language Models (LLaMA, GPT)",
+        "abstract": "We evaluate fine-tuned LLaMA-2 and GPT-3.5 models for automated ICD-10 and CPT code assignment from clinical documentation. The best-performing model achieves 88.3% top-3 accuracy on a benchmark of 15,000 clinical notes, with potential to reduce coding overhead by 60% in hospital billing departments.",
+        "challenges": "Imbalanced code distribution with long-tail rare codes, hierarchical code structure complexity, hallucination of non-existent codes, clinical documentation variability across providers, and integration with existing EHR coding workflows.",
+        "future_scope": "Real-time coding suggestion during clinical documentation, cross-institutional coding standardization, audit trail generation for compliance, and integration with value-based care models."
+    },
+    {
+        "id": 9,
+        "title": "Graph Neural Networks for Drug-Drug Interaction Prediction",
+        "year": 2023,
+        "domain": "Drug Discovery",
+        "ai_method": "Graph Neural Networks",
+        "abstract": "We introduce a relational graph convolutional network that models drug-drug interactions as a heterogeneous graph incorporating drug molecular structures, protein targets, and known interaction types. The model achieves AUPR of 0.876 on the DrugBank dataset, identifying 47 novel high-confidence interactions validated through literature mining.",
+        "challenges": "Sparse interaction matrix with severe class imbalance, lack of standardized negative interaction data, temporal drift as new drugs enter market, computational scalability for large-scale drug libraries, and experimental validation costs for predicted interactions.",
+        "future_scope": "Integration with pharmacokinetic modeling, prediction of severity and mechanism of interactions, personalized drug interaction risk assessment, and incorporation of real-world evidence from EHR data."
+    },
+    {
+        "id": 10,
+        "title": "Self-Supervised Learning for Medical Image Segmentation with Limited Labels",
+        "year": 2024,
+        "domain": "Medical Imaging",
+        "ai_method": "Self-Supervised Learning",
+        "abstract": "We propose a contrastive self-supervised pretraining framework for medical image segmentation that reduces annotation requirements by 80% while maintaining 95% of fully-supervised performance. The method leverages domain-specific augmentations and achieves Dice scores of 0.89 for brain tumor segmentation on BraTS dataset.",
+        "challenges": "Design of effective pretext tasks for medical images, domain gap between natural and medical image representations, negative sampling strategies for limited data regimes, transferability across anatomical regions and modalities, and evaluation protocols for self-supervised methods.",
+        "future_scope": "Few-shot segmentation for rare anatomies, continual pretraining as new data becomes available, integration with active learning for efficient annotation, and foundation models for medical imaging."
+    },
+    {
+        "id": 11,
+        "title": "Wearable Sensor Data Analysis for Early Parkinson's Disease Detection",
+        "year": 2023,
+        "domain": "Wearable Health",
+        "ai_method": "Time Series Analysis (LSTM)",
+        "abstract": "This study applies LSTM networks to accelerometer and gyroscope data from smartwatches to detect early-stage Parkinson's disease. Analysis of 2,500 hours of sensor data from 500 participants achieves 91.4% classification accuracy, with gait and tremor features identified as most discriminative.",
+        "challenges": "Sensor noise and artifacts in free-living conditions, inter-subject variability in movement patterns, battery and computational constraints of wearable devices, data labeling requirements for supervised approaches, and privacy concerns with continuous monitoring.",
+        "future_scope": "Remote patient monitoring platforms, prodromal symptom detection for early intervention, integration with smartphone-based assessments, and personalized baselines accounting for age and activity level."
+    },
+    {
+        "id": 12,
+        "title": "Causal Machine Learning for Estimating Treatment Effects from Observational Health Data",
+        "year": 2024,
+        "domain": "Causal Inference",
+        "ai_method": "Causal ML (Double ML, Causal Forests)",
+        "abstract": "We apply causal forest and double machine learning methods to estimate heterogeneous treatment effects of ACE inhibitors on renal outcomes using observational EHR data from 120,000 patients. Results show significant treatment effect heterogeneity across patient subgroups, with causal methods identifying subpopulations that would be missed by traditional risk models.",
+        "challenges": "Unobserved confounding in observational data, measurement error in EHR variables, selection bias in treatment assignment, positivity violations in high-dimensional covariate spaces, and sensitivity analysis requirements for causal claims.",
+        "future_scope": "Integration with instrumental variable approaches, dynamic treatment regime estimation, transportability of causal effects across populations, and causal discovery from observational healthcare data."
+    },
+    {
+        "id": 13,
+        "title": "AI-Powered Clinical Trial Matching Using Natural Language Processing",
+        "year": 2024,
+        "domain": "Clinical Trials",
+        "ai_method": "NLP and Information Retrieval",
+        "abstract": "We develop an end-to-end clinical trial matching system that uses NLP to extract eligibility criteria from trial protocols and match against structured patient data from EHRs. The system reduces screening time by 70% while identifying 2.3 times more eligible patients per trial compared to manual methods in a deployment across three academic medical centers.",
+        "challenges": "Ambiguity and complexity of eligibility criteria language, temporal matching requirements for longitudinal patient data, handling of exclusion criteria hierarchies, trial recruitment competition dynamics, and integration with existing clinical trial management systems.",
+        "future_scope": "Real-time trial matching at point of care, patient-facing trial discovery portals, matching across international trial registries, and AI-assisted protocol feasibility assessment before trial initiation."
+    },
+    {
+        "id": 14,
+        "title": "Differential Privacy in Healthcare Data Sharing: A Practical Framework",
+        "year": 2023,
+        "domain": "Privacy-Preserving ML",
+        "ai_method": "Differential Privacy",
+        "abstract": "This paper presents a practical framework for implementing differential privacy in healthcare data sharing scenarios, evaluating the privacy-utility tradeoff across multiple ML tasks. Results show that with epsilon values between 5 and 10, acceptable model utility can be maintained while providing meaningful privacy guarantees against membership inference attacks.",
+        "challenges": "Privacy budget composition across multiple queries, utility degradation in high-dimensional genomic data, implementation complexity for healthcare organizations, lack of standardized privacy auditing frameworks, and regulatory alignment with HIPAA and GDPR requirements.",
+        "future_scope": "Adaptive privacy budget allocation based on query sensitivity, integration with secure enclaves for hybrid privacy models, standardized privacy audits for healthcare ML, and international privacy framework harmonization."
+    },
+    {
+        "id": 15,
+        "title": "Transfer Learning for Rare Disease Diagnosis Using Foundation Models",
+        "year": 2024,
+        "domain": "Rare Diseases",
+        "ai_method": "Transfer Learning / Foundation Models",
+        "abstract": "We investigate the application of medical foundation models for rare disease diagnosis through transfer learning from common disease representations. Using a population of 3,200 rare disease patients across 85 conditions, our approach achieves 82.7% top-5 accuracy, demonstrating that shared pathological features enable effective transfer to rare conditions with limited training data.",
+        "challenges": "Extreme class imbalance with some diseases having fewer than 10 cases, phenotypic heterogeneity within rare diseases, lack of standardized diagnostic criteria for many rare conditions, data silos across rare disease registries, and validation challenges due to small sample sizes.",
+        "future_scope": "Continual learning as new rare disease cases are identified, international rare disease data consortia, foundation model fine-tuning for ultra-rare conditions, and integration with newborn screening programs."
+    },
+    {
+        "id": 16,
+        "title": "Healthcare Chatbots for Mental Health Screening and Triage",
+        "year": 2024,
+        "domain": "Digital Mental Health",
+        "ai_method": "Conversational AI (LLMs)",
+        "abstract": "We evaluate a GPT-4-based conversational agent for mental health screening that administers validated PHQ-9 and GAD-7 assessments through natural conversation. In a randomized trial with 450 participants, the AI chatbot achieves 93% sensitivity for depression screening while demonstrating higher patient engagement and disclosure rates compared to traditional survey administration.",
+        "challenges": "Ethical concerns around AI in mental healthcare, handling of crisis situations requiring immediate human intervention, empathy and therapeutic alliance in text-based interactions, cultural sensitivity in mental health assessment, and liability framework for AI-generated screening recommendations.",
+        "future_scope": "Integration with digital therapeutics platforms, multilingual mental health support, longitudinal mood tracking and early warning systems, and stepped-care models combining AI screening with human therapist intervention."
+    },
+    {
+        "id": 17,
+        "title": "Machine Learning for Predicting Hospital Readmission Using Social Determinants of Health",
+        "year": 2023,
+        "domain": "Social Determinants",
+        "ai_method": "Ensemble Methods (XGBoost, Random Forest)",
+        "abstract": "This study incorporates social determinants of health (SDOH) data including income, education, housing stability, and food access into readmission prediction models. Adding SDOH features improves AUC from 0.74 to 0.81 compared to clinical-only models, with housing instability and food insecurity emerging as top predictive features across multiple patient populations.",
+        "challenges": "Sparsity and reliability of SDOH data in EHRs, spatial autocorrelation and ecological fallacy in area-level SDOH measures, temporal dynamics of social circumstances, potential for algorithmic bias against disadvantaged populations, and integration of social services data with clinical systems.",
+        "future_scope": "Real-time SDOH screening integration with community resource referral systems, causal analysis of intervention effectiveness, health equity impact assessment of ML models, and multi-sector data sharing for comprehensive patient context."
+    },
+    {
+        "id": 18,
+        "title": "Counterfactual Explanations for Clinical AI: A User-Centered Evaluation",
+        "year": 2024,
+        "domain": "Explainable AI",
+        "ai_method": "Counterfactual Explanations",
+        "abstract": "We conduct a user-centered evaluation of counterfactual explanations for clinical ML models with 25 physicians. Counterfactual explanations significantly outperform feature-attribution methods (SHAP, LIME) in supporting clinicians' ability to verify, trust, and act upon model recommendations, with 78% of physicians preferring counterfactual explanations for treatment decision support.",
+        "challenges": "Generation of realistic and actionable counterfactuals in constrained clinical feature spaces, ensuring counterfactual validity across different patient populations, cognitive load of multiple counterfactual scenarios, evaluation metrics for explanation quality beyond user satisfaction, and integration into clinical workflows with time constraints.",
+        "future_scope": "Personalized counterfactual generation based on clinician mental models, interactive counterfactual exploration interfaces, causal counterfactuals incorporating domain knowledge, and standardized clinical XAI evaluation frameworks."
+    },
+    {
+        "id": 19,
+        "title": "Continuous Learning in Clinical Prediction Models: Concept Drift Detection and Adaptation",
+        "year": 2024,
+        "domain": "MLOps in Healthcare",
+        "ai_method": "Continual Learning",
+        "abstract": "We propose a framework for continuous monitoring and adaptation of clinical prediction models that detects concept drift using statistical process control and triggers model retraining. Evaluated on sepsis prediction models across 3 years of data from a tertiary care hospital, the framework maintains AUC above 0.85 while reducing unnecessary retraining by 40% compared to fixed retraining schedules.",
+        "challenges": "Distinguishing clinically meaningful drift from random variation, maintaining model versioning and audit trails, coordination of retraining with clinical deployment schedules, handling of seasonal and cyclical patterns in healthcare data, and resource constraints for continuous ML operations.",
+        "future_scope": "Automated root cause analysis for model degradation, adaptive learning rate adjustment for online learning, integration with model governance frameworks, and multi-hospital drift monitoring networks."
+    },
+    {
+        "id": 20,
+        "title": "Generative AI for Synthetic Electronic Health Record Generation",
+        "year": 2024,
+        "domain": "Generative AI",
+        "ai_method": "Diffusion Models, LLMs",
+        "abstract": "We present a two-stage generative framework combining tabular diffusion models with clinical LLMs to generate realistic synthetic EHR data including structured vitals, laboratory results, and unstructured clinical notes. Synthetic data achieves 94% fidelity on statistical metrics and supports downstream ML tasks within 2% of real-data performance across five prediction tasks.",
+        "challenges": "Preservation of complex temporal dependencies and clinical correlations, prevention of patient re-identification from synthetic data, evaluation metrics for multivariate synthetic data quality, computational cost of high-resolution generative models, and regulatory acceptance pathways for synthetic data in medical device development.",
+        "future_scope": "Conditional generation for rare disease and underrepresented populations, synthetic control arms for clinical trials, privacy-preserving data sharing repositories, and integration with digital twin technologies for personalized medicine."
+    },
+    {
+        "id": 21,
+        "title": "Vision-Language Models for Radiology Report Generation",
+        "year": 2024,
+        "domain": "Medical Imaging",
+        "ai_method": "Vision-Language Models (CLIP, BLIP)",
+        "abstract": "We fine-tune a vision-language model pre-trained on medical image-text pairs to automatically generate radiology reports from chest X-rays. The model achieves BLEU-4 scores of 0.368 and demonstrates clinical accuracy in identifying and describing 85% of critical findings, with potential to reduce radiologist reporting time by 30%.",
+        "challenges": "Clinical accuracy and completeness of generated reports, handling of incidental findings, rare pathology reporting, integration with radiology workflow systems, and medicolegal liability for AI-generated reports requiring radiologist oversight.",
+        "future_scope": "Interactive report drafting with radiologist refinement, multilingual report generation, structured report templates conforming to reporting standards, and integration with PACS systems for real-time clinical use."
+    },
+    {
+        "id": 22,
+        "title": "AI Fairness in Healthcare: A Systematic Audit of Bias Across Demographic Groups",
+        "year": 2023,
+        "domain": "AI Ethics and Fairness",
+        "ai_method": "Fairness-Aware ML",
+        "abstract": "We conduct a systematic audit of 15 clinical prediction models across 5 healthcare applications to evaluate performance disparities across race, ethnicity, gender, and socioeconomic status. Results reveal consistent performance degradation for minority groups in 12 of 15 models, with AUC differences of 0.05-0.12. We evaluate mitigation strategies including reweighting, adversarial debiasing, and equalized odds post-processing.",
+        "challenges": "Measurement and definition of fairness in clinical contexts, intersectional bias analysis with small subgroup samples, tradeoffs between fairness and overall model performance, lack of demographic data completeness in EHRs, and downstream impact assessment of bias mitigation strategies.",
+        "future_scope": "Prospective fairness monitoring in deployed clinical AI, community-engaged model development processes, regulatory frameworks for algorithmic fairness in healthcare, and fairness-aware foundation model development."
+    }
+]

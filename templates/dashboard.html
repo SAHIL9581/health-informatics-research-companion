@@ -1,0 +1,110 @@
+{% extends "base.html" %}
+{% block page_title %}Dashboard{% endblock %}
+{% block content %}
+<div class="dashboard-container">
+    <div class="summary-cards" id="summaryCards">
+        <div class="summary-card loading-card">
+            <div class="card-header">
+                <span class="card-icon">&#9776;</span>
+                <span class="card-label">Research Papers</span>
+            </div>
+            <div class="card-value" id="totalPapers">--</div>
+            <div class="card-footer">Curated publications</div>
+        </div>
+        <div class="summary-card loading-card">
+            <div class="card-header">
+                <span class="card-icon">&#9673;</span>
+                <span class="card-label">Research Domains</span>
+            </div>
+            <div class="card-value" id="totalDomains">--</div>
+            <div class="card-footer">Covered domains</div>
+        </div>
+        <div class="summary-card loading-card">
+            <div class="card-header">
+                <span class="card-icon">&#9671;</span>
+                <span class="card-label">AI Methods</span>
+            </div>
+            <div class="card-value" id="totalMethods">--</div>
+            <div class="card-footer">ML/DL approaches</div>
+        </div>
+        <div class="summary-card loading-card">
+            <div class="card-header">
+                <span class="card-icon">&#9733;</span>
+                <span class="card-label">Research Gap Areas</span>
+            </div>
+            <div class="card-value" id="totalGaps">8</div>
+            <div class="card-footer">Identified gaps</div>
+        </div>
+    </div>
+
+    <div class="dashboard-grid">
+        <div class="dashboard-panel panel-papers">
+            <div class="panel-header">
+                <h3>Papers by Domain</h3>
+            </div>
+            <div class="panel-body">
+                <canvas id="domainChart"></canvas>
+            </div>
+        </div>
+        <div class="dashboard-panel panel-methods">
+            <div class="panel-header">
+                <h3>Papers by AI Method</h3>
+            </div>
+            <div class="panel-body">
+                <canvas id="methodChart"></canvas>
+            </div>
+        </div>
+    </div>
+
+    <div class="dashboard-panel panel-activity">
+        <div class="panel-header">
+            <h3>Recent Activity</h3>
+        </div>
+        <div class="panel-body">
+            <div class="activity-feed" id="activityFeed">
+                <div class="activity-item">
+                    <span class="activity-dot"></span>
+                    <div class="activity-content">
+                        <strong>System initialized</strong>
+                        <span class="activity-time">Ready</span>
+                    </div>
+                </div>
+                <div class="activity-item">
+                    <span class="activity-dot"></span>
+                    <div class="activity-content">
+                        <strong>Sample dataset loaded</strong>
+                        <span class="activity-time">500 patient records</span>
+                    </div>
+                </div>
+                <div class="activity-item">
+                    <span class="activity-dot"></span>
+                    <div class="activity-content">
+                        <strong>Papers indexed</strong>
+                        <span class="activity-time">22 publications</span>
+                    </div>
+                </div>
+                <div class="activity-item">
+                    <span class="activity-dot"></span>
+                    <div class="activity-content">
+                        <strong>ML models available</strong>
+                        <span class="activity-time">4 algorithms</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="dashboard-panel panel-trends">
+        <div class="panel-header">
+            <h3>Publication Year Distribution</h3>
+        </div>
+        <div class="panel-body">
+            <canvas id="yearChart"></canvas>
+        </div>
+    </div>
+</div>
+{% endblock %}
+{% block extra_scripts %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+{% endblock %}

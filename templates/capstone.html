@@ -1,0 +1,96 @@
+{% extends "base.html" %}
+{% block page_title %}Capstone Analysis{% endblock %}
+{% block content %}
+<div class="capstone-container" id="capstoneContainer">
+    <div class="loading">Loading capstone analysis...</div>
+</div>
+{% endblock %}
+{% block extra_scripts %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="{{ url_for('static', filename='js/main.js') }}"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    fetch('/api/capstone')
+        .then(r => r.json())
+        .then(resp => {
+            if (!resp.success) {
+                document.getElementById('capstoneContainer').innerHTML = '<div class="error-message">Failed to load capstone data.</div>';
+                return;
+            }
+            const d = resp.data;
+            let html = '';
+
+            html += '<section class="capstone-section"><h2>Problem Statement</h2>';
+            html += '<div class="capstone-card"><p>' + d.problem_statement + '</p></div></section>';
+
+            html += '<section class="capstone-section"><h2>Literature Summary</h2>';
+            html += '<div class="capstone-card"><h3>Overview</h3><p>' + d.literature_summary.overview + '</p>';
+            html += '<h3>Key Findings</h3><ul>';
+            d.literature_summary.key_findings.forEach(function(f) {
+                html += '<li>' + f + '</li>';
+            });
+            html += '</ul>';
+            html += '<h3>Methodological Trends</h3><ul>';
+            d.literature_summary.methodological_trends.forEach(function(t) {
+                html += '<li>' + t + '</li>';
+            });
+            html += '</ul></div></section>';
+
+            html += '<section class="capstone-section"><h2>Research Gaps</h2>';
+            html += '<div class="gaps-grid">';
+            d.research_gaps.forEach(function(g) {
+                const priorityClass = g.priority.toLowerCase();
+                html += '<div class="gap-card gap-' + priorityClass + '">';
+                html += '<div class="gap-priority">' + g.priority + ' Priority</div>';
+                html += '<h3>' + g.gap + '</h3>';
+                html += '<p>' + g.description + '</p>';
+                html += '</div>';
+            });
+            html += '</div></section>';
+
+            html += '<section class="capstone-section"><h2>Candidate Datasets</h2>';
+            html += '<div class="datasets-grid">';
+            d.candidate_datasets.forEach(function(ds) {
+                html += '<div class="dataset-card">';
+                html += '<h3>' + ds.name + '</h3>';
+                html += '<p>' + ds.description + '</p>';
+                html += '<div class="dataset-meta"><span class="meta-label">Use Case:</span> ' + ds.use_case + '</div>';
+                html += '<div class="dataset-meta"><span class="meta-label">Size:</span> ' + ds.size + '</div>';
+                html += '</div>';
+            });
+            html += '</div></section>';
+
+            html += '<section class="capstone-section"><h2>Candidate Algorithms</h2>';
+            html += '<div class="algorithms-grid">';
+            d.candidate_algorithms.forEach(function(algo) {
+                html += '<div class="algo-card">';
+                html += '<h3>' + algo.name + '</h3>';
+                html += '<p>' + algo.description + '</p>';
+                html += '<div class="algo-detail"><strong>Suitable for:</strong> ' + algo.suitable_for + '</div>';
+                html += '<div class="algo-detail"><strong>Strengths:</strong> ' + algo.strengths + '</div>';
+                html += '</div>';
+            });
+            html += '</div></section>';
+
+            html += '<section class="capstone-section"><h2>Expected Outcomes</h2>';
+            html += '<ul class="outcomes-list">';
+            d.expected_outcomes.forEach(function(o) {
+                html += '<li>' + o + '</li>';
+            });
+            html += '</ul></section>';
+
+            html += '<section class="capstone-section"><h2>Future Extensions</h2>';
+            html += '<ul class="outcomes-list">';
+            d.future_extensions.forEach(function(fe) {
+                html += '<li>' + fe + '</li>';
+            });
+            html += '</ul></section>';
+
+            document.getElementById('capstoneContainer').innerHTML = html;
+        })
+        .catch(function(err) {
+            document.getElementById('capstoneContainer').innerHTML = '<div class="error-message">Error loading capstone: ' + err.message + '</div>';
+        });
+});
+</script>
+{% endblock %}
